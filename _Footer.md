@@ -1,1 +1,1 @@
-**** Github, Zenhub, Visio, Creatly, MEAN stack, Android studio, Amazon webservices, Ionic framework
+Highlights: Github, Zenhub, Visio, Creatly, MEAN stack, Android studio, Amazon webservices, Ionic framework
