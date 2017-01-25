@@ -3,7 +3,7 @@
 # ASE-Lab-Assignments(CS5551-2017 Spring)
 
 > Name      :   Rohithkumar Nagulapati          
-> Id        :   16244178         
+> Class Id  :   57      
 > Mail-id   :   rnd95@mail.umkc.edu         
 > Professor :   Yung Yung Lee       
 [MyGithub](https://github.com/ROHITHKUMAR1202/ASE-Lab-Assignments)       
