@@ -1,0 +1,8 @@
+![Design of Login Page](https://github.com/ROHITHKUMARN/ASE-Lab-Assignments/blob/master/Lab_Assignment3/Documentation/loginp.png)
+![Design of homepage](https://github.com/ROHITHKUMARN/ASE-Lab-Assignments/blob/master/Lab_Assignment3/Documentation/homepage.png)
+![Design of Restaurant page](https://github.com/ROHITHKUMARN/ASE-Lab-Assignments/blob/master/Lab_Assignment3/Documentation/Kapi.png)
+![Login Page](https://github.com/ROHITHKUMARN/ASE-Lab-Assignments/blob/master/Lab_Assignment3/Documentation/Loginpage.PNG)
+![Oauth Demo](https://github.com/ROHITHKUMARN/ASE-Lab-Assignments/blob/master/Lab_Assignment3/Documentation/Oauth.PNG)
+![Map for search](https://github.com/ROHITHKUMARN/ASE-Lab-Assignments/blob/master/Lab_Assignment3/Documentation/home.PNG)
+![Map showing Restaurants](https://github.com/ROHITHKUMARN/ASE-Lab-Assignments/blob/master/Lab_Assignment3/Documentation/Restaurants.PNG)
+![Knowledge API demo](https://github.com/ROHITHKUMARN/ASE-Lab-Assignments/blob/master/Lab_Assignment3/Documentation/Knowledge.PNG)
